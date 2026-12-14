@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2f2f7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Year Log">
+<title>Year Log</title>
+<meta name="claude:search" content="A personal year tracker for a gap year: daily check-ins for FRM and Python study blocks, reading, Duolingo Korean and Go, climbing sessions with grades and gym, a declutter photo wall, and podcast notes. iOS-style grouped lists with a week date strip, pastel collection tiles and a yearly heat calendar. Similar to a habit tracker or bullet journal app.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css" rel="stylesheet">
+<link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<main id="view"></main>
+<nav id="nav">
+  <a href="#today" data-route="today"><i class="ti ti-sun"></i>今天</a>
+  <a href="#study" data-route="study"><i class="ti ti-school"></i>学习</a>
+  <a href="#climb" data-route="climb"><i class="ti ti-mountain"></i>攀岩</a>
+  <a href="#records" data-route="records"><i class="ti ti-layout-grid"></i>记录</a>
+  <a href="#year" data-route="year"><i class="ti ti-calendar-stats"></i>一年</a>
+</nav>
+<div id="sheet-wrap" hidden>
+  <div id="sheet-bg"></div>
+  <section id="sheet"></section>
+</div>
+<div id="ask" hidden></div>
+<div id="toast" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

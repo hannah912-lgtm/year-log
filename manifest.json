@@ -1,0 +1,11 @@
+{
+  "name": "Year Log",
+  "short_name": "Year Log",
+  "start_url": "./#today",
+  "display": "standalone",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
