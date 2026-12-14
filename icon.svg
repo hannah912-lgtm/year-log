@@ -1,7 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#f5efe3"/>
-  <rect x="96" y="120" width="320" height="300" rx="28" fill="#fffaf0" stroke="#3d342b" stroke-width="14"/>
-  <rect x="190" y="92" width="132" height="44" rx="6" fill="#d9a441" opacity=".8" transform="rotate(-4 256 114)"/>
-  <g fill="#c8714f"><rect x="140" y="190" width="48" height="48" rx="10"/><rect x="232" y="190" width="48" height="48" rx="10" opacity=".55"/><rect x="324" y="190" width="48" height="48" rx="10" opacity=".3"/>
-  <rect x="140" y="282" width="48" height="48" rx="10" opacity=".3"/><rect x="232" y="282" width="48" height="48" rx="10"/><rect x="324" y="282" width="48" height="48" rx="10" opacity=".75"/></g>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f86f7"/><stop offset="1" stop-color="#2f5fd0"/></linearGradient></defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <rect x="104" y="128" width="304" height="276" rx="44" fill="#fff"/>
+  <rect x="104" y="128" width="304" height="70" rx="44" fill="#e8efff"/>
+  <rect x="104" y="170" width="304" height="28" fill="#e8efff"/>
+  <rect x="170" y="100" width="22" height="64" rx="11" fill="#fff"/>
+  <rect x="320" y="100" width="22" height="64" rx="11" fill="#fff"/>
+  <g>
+    <rect x="148" y="226" width="56" height="56" rx="14" fill="#6ee7b7"/>
+    <rect x="228" y="226" width="56" height="56" rx="14" fill="#5eead4"/>
+    <rect x="308" y="226" width="56" height="56" rx="14" fill="#e5e5ea"/>
+    <rect x="148" y="306" width="56" height="56" rx="14" fill="#7dd3fc"/>
+    <rect x="228" y="306" width="56" height="56" rx="14" fill="#2f6fec"/>
+    <rect x="308" y="306" width="56" height="56" rx="14" fill="#93c5fd"/>
+  </g>
 </svg>
